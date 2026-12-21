@@ -1,0 +1,22 @@
+Mixed|Price|Good quality, but could be cheaper.
+Positive|Quality|The quality is top-notch.
+Positive|Service|Customer support was very helpful.
+Negative|Price|Not worth the money.
+Positive|Experience|Great purchase, very satisfied.
+Positive|Delivery|Five stars for the quick delivery.
+Positive|Experience|I love this product, will buy again!
+Neutral|Experience|Average experience, nothing special.
+Positive|Delivery|Shipping was fast and the item was well-packaged.
+Mixed|Instructions|The product is okay, but the instructions were unclear.
+Positive|Quality|The build quality is impressive.
+Positive|Experience|Excellent product, highly recommend!
+Positive|Experience|Exceeded my expectations!
+Negative|Experience|Product did not meet my expectations.
+Negative|Delivery|The product arrived late.
+Positive|Price|Amazing value for the price.
+Negative|Quality|Disappointed with the performance.
+Negative|Experience|I had a bad experience with this product.
+Negative|Quality|The product stopped working after a month.
+Negative|Service|Terrible customer service, would not buy again.
+Negative|Quality|Not satisfied, the product broke after a week.
+Negative|Appearance|The color was different from what was shown.
